@@ -2,83 +2,315 @@
 <html lang="en">
 
 <head>
-
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-  <meta name="description" content="">
-  <meta name="author" content="">
+  <meta name="description" content="Academic profile and curriculum vitae of Simone Porcu, Assistant Professor at the University of Cagliari.">
+  <meta name="author" content="Simone Porcu">
 
-  <title>Simone Porcu CV</title>
+  <title>Simone Porcu | Academic CV</title>
 
-  <!-- Bootstrap core CSS -->
   <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-
-  <!-- Custom fonts for this template -->
   <link href="https://fonts.googleapis.com/css?family=Saira+Extra+Condensed:500,700" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css?family=Muli:400,400i,800,800i" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css?family=Muli:400,400i,700,800" rel="stylesheet">
   <link href="vendor/fontawesome-free/css/all.min.css" rel="stylesheet">
-
-  <!-- Custom styles for this template -->
   <link href="css/resume.min.css" rel="stylesheet">
 
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      color: #4f5862;
+    }
+
+    a {
+      overflow-wrap: anywhere;
+    }
+
+    .text-primary,
+    a:not(.nav-link):not(.navbar-brand) {
+      color: #3f6f89 !important;
+    }
+
+    .bg-primary {
+      background-color: #315f78 !important;
+    }
+
+    .resume-section {
+      max-width: 1200px;
+    }
+
+    .resume-section h2 {
+      margin-bottom: 2rem !important;
+    }
+
+    .resume-item {
+      border-left: 3px solid rgba(49, 95, 120, 0.18);
+      padding-left: 1.25rem;
+    }
+
+    .subheading {
+      line-height: 1.25;
+    }
+
+    .lead-summary {
+      max-width: 1050px;
+    }
+
+    .topic-badge {
+      display: inline-block;
+      margin: 0 0.35rem 0.45rem 0;
+      padding: 0.38rem 0.7rem;
+      border-radius: 999px;
+      background: rgba(49, 95, 120, 0.1);
+      color: #315f78;
+      font-size: 0.84rem;
+      font-weight: 700;
+    }
+
+    .highlight-card,
+    .research-card,
+    .project-card {
+      height: 100%;
+      border: 1px solid rgba(49, 95, 120, 0.16);
+      border-radius: 0.5rem;
+      background: #fff;
+      box-shadow: 0 0.25rem 1rem rgba(31, 45, 61, 0.06);
+      padding: 1.25rem;
+    }
+
+    .highlight-number {
+      display: block;
+      color: #315f78;
+      font-family: "Saira Extra Condensed", sans-serif;
+      font-size: 2rem;
+      font-weight: 700;
+      line-height: 1;
+    }
+
+    .role-date {
+      min-width: 190px;
+      color: #315f78;
+      font-weight: 700;
+    }
+
+    .compact-list li {
+      margin-bottom: 0.65rem;
+    }
+
+    .publication-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .publication-list li {
+      margin-bottom: 0.9rem;
+      padding-left: 3.1rem;
+      position: relative;
+      line-height: 1.55;
+    }
+
+    .pub-code {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 2.7rem;
+      color: #315f78;
+      font-weight: 800;
+    }
+
+    .publication-list em {
+      color: #343a40;
+    }
+
+    .doi-link {
+      white-space: nowrap;
+    }
+
+    .section-note {
+      border-left: 4px solid #315f78;
+      background: rgba(49, 95, 120, 0.07);
+      padding: 0.9rem 1rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .social-icons a {
+      margin-right: 0.5rem;
+      color: #fff !important;
+    }
+
+    #sideNav .navbar-brand,
+    #sideNav .navbar-nav .nav-link {
+      color: rgba(255, 255, 255, 0.72) !important;
+    }
+
+    #sideNav .navbar-brand:hover,
+    #sideNav .navbar-brand:focus,
+    #sideNav .navbar-nav .nav-link:hover,
+    #sideNav .navbar-nav .nav-link:focus,
+    #sideNav .navbar-nav .nav-link.active {
+      color: #fff !important;
+    }
+
+    #sideNav .navbar-nav .nav-item .nav-link {
+      padding-top: 0.32rem;
+      padding-bottom: 0.32rem;
+      font-size: 0.82rem;
+    }
+
+    @media (min-width: 992px) {
+      #sideNav .navbar-nav {
+        max-height: calc(100vh - 14.5rem);
+        overflow-y: auto;
+        width: 100%;
+      }
+    }
+
+    @media (max-width: 767.98px) {
+      .resume-item {
+        padding-left: 0.85rem;
+      }
+
+      .role-date {
+        margin-top: 0.5rem;
+      }
+
+      .publication-list li {
+        padding-left: 0;
+      }
+
+      .pub-code {
+        display: block;
+        position: static;
+        width: auto;
+        margin-bottom: 0.15rem;
+      }
+    }
+
+    @media print {
+      #sideNav,
+      .navbar-toggler,
+      .social-icons {
+        display: none !important;
+      }
+
+      body {
+        padding: 0 !important;
+      }
+
+      .resume-section {
+        min-height: auto !important;
+        padding: 1.25rem !important;
+        page-break-inside: avoid;
+      }
+    }
+  </style>
 </head>
 
 <body id="page-top">
 
-  <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav">
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav" aria-label="Main navigation">
     <a class="navbar-brand js-scroll-trigger" href="#page-top">
       <span class="d-block d-lg-none">Simone Porcu</span>
       <span class="d-none d-lg-block">
-        <img class="img-fluid img-profile rounded-circle mx-auto mb-2" src="https://scholar.googleusercontent.com/citations?view_op=view_photo&user=-3k6Zf8AAAAJ&citpid=5" alt="">
+        <img class="img-fluid img-profile rounded-circle mx-auto mb-2"
+          src="https://scholar.googleusercontent.com/citations?view_op=view_photo&amp;user=-3k6Zf8AAAAJ&amp;citpid=5"
+          alt="Portrait of Simone Porcu">
       </span>
     </a>
-    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
+      aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon"></span>
     </button>
     <div class="collapse navbar-collapse" id="navbarSupportedContent">
       <ul class="navbar-nav">
-        <li class="nav-item">
-          <a class="nav-link js-scroll-trigger" href="#about">About</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link js-scroll-trigger" href="#experience">Experience</a>
-        </li>
+        <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#experience">Experience</a></li>
+        <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#education">Education</a></li>
+        <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#research">Research</a></li>
+        <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#teaching">Teaching</a></li>
+        <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#awards">Awards</a></li>
+        <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#service">Service</a></li>
+        <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#talks">Talks</a></li>
+        <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#publications">Publications</a></li>
       </ul>
     </div>
   </nav>
 
-  <div class="container-fluid p-0">
+  <main class="container-fluid p-0">
 
     <section class="resume-section p-3 p-lg-5 d-flex align-items-center" id="about">
       <div class="w-100">
         <h1 class="mb-0">Simone
-          <span class="text-primary"><a href="https://sites.unica.it/net4u/simone-porcu/" target="blank">Porcu</a></span>
+          <span class="text-primary"><a href="https://sites.unica.it/net4u/simone-porcu/" target="_blank" rel="noopener noreferrer">Porcu</a></span>
         </h1>
-        <div class="subheading mb-5">Cagliari, Italy 09123 · +39 070 6755903 ·
+        <div class="subheading mb-4">Cagliari, Italy · +39 070 6755903 ·
           <a href="mailto:simone.porcu@unica.it">simone.porcu[at]unica[dot]it</a>
         </div>
-        <p class="lead mb-5">Assistant professor at University of Cagliari
-          <h3>Career Highlights:</h3>
-          <ul>
-			<li>2018 – today: Member of Consorzio Nazionale Italiano per le Telecomunicazioni (CNIT)</li>
-			<li>2018 – today: Member of Institute of Electrical and Electronic Engineers (IEEE)</li>
-			<li>2018-2019: Visiting PhD student presso Technical University of Berlin, Berlin, Germany</li>
-			<li>2019 - 2020: International collaboration with Technical University of Berlin, Berlin, Germany</li>
-			<li>2019 - 2020: International collaboration with Transilvania University of Brasov, Brasov, Romania</li>
-			<li>2021-today: Member of Multimedia Communications Technical Committee</li>
-			<li>2022-today: Member of IEEE Computer Society Standards Activities Board Standards Committee (C/SAB SC) Metaverse PAR Study Group (MSG)</li>
-		  	<li>2022-today: Serving as Associate Editor for IEEE Communication Society Communications-Frontiers Journal</li>
-		  	<li>2023: General Chair at the 2023 IEEE SPS / EURASIP Summer School on Metaverse Technologies (S3P‐2023)l</li>
-		  	<li>2023: MMTC2023 Best Journal paper award with the paper "Estimation of the quality of experience during video streaming from facial expression and gaze direction."</li>
-		  	<li>2023: Diversity and Societal Impact Award winner with the paper "Are Quality and Sustainability Reconcilable? A Subjective Study on Video QoE, Luminance and Resolution"</li>
-          </ul>
-</p>
+
+        <p class="lead lead-summary mb-3">
+          Assistant Professor in Telecommunications at the Department of Electrical and Electronic Engineering,
+          University of Cagliari, and member of the Networks for Humans Laboratory (Net4U).
+        </p>
+        <p class="lead-summary mb-4">
+          My research focuses on Quality of Experience, human-centred signal processing, distributed and federated
+          artificial intelligence, immersive services, 3D point clouds, Human Digital Twins, 5G/6G networks, the
+          Internet of Things, and smart mobility. I develop non-intrusive models that use facial expressions, gaze,
+          speech, network measurements, and application data to estimate and manage users' perceived quality.
+        </p>
+
+        <div class="mb-4" aria-label="Research topics">
+          <span class="topic-badge">Quality of Experience</span>
+          <span class="topic-badge">Federated Learning</span>
+          <span class="topic-badge">Human Digital Twins</span>
+          <span class="topic-badge">Metaverse and XR</span>
+          <span class="topic-badge">3D Point Clouds</span>
+          <span class="topic-badge">5G/6G</span>
+          <span class="topic-badge">IoT and Smart Mobility</span>
+        </div>
+
+        <div class="row mb-4">
+          <div class="col-sm-6 col-xl-3 mb-3">
+            <div class="highlight-card">
+              <span class="highlight-number">47</span>
+              scientific publications
+            </div>
+          </div>
+          <div class="col-sm-6 col-xl-3 mb-3">
+            <div class="highlight-card">
+              <span class="highlight-number">2</span>
+              projects as Scientific Coordinator or PI
+            </div>
+          </div>
+          <div class="col-sm-6 col-xl-3 mb-3">
+            <div class="highlight-card">
+              <span class="highlight-number">2</span>
+              international research awards in 2023
+            </div>
+          </div>
+          <div class="col-sm-6 col-xl-3 mb-3">
+            <div class="highlight-card">
+              <span class="highlight-number">2026</span>
+              QoMEX Rising Star Award finalist
+            </div>
+          </div>
+        </div>
+
         <div class="social-icons">
-          <a href="https://www.linkedin.com/in/simone-porcu-257ba41a1/">
-            <i class="fab fa-linkedin-in"></i>
+          <a href="https://www.linkedin.com/in/simone-porcu-257ba41a1/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+            <i class="fab fa-linkedin-in" aria-hidden="true"></i>
           </a>
-          <a href="https://scholar.google.com/citations?user=-3k6Zf8AAAAJ&hl=it">
-            <i class="fab fa-google"></i>
+          <a href="https://scholar.google.com/citations?user=-3k6Zf8AAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar profile">
+            <i class="fab fa-google" aria-hidden="true"></i>
+          </a>
+          <a href="https://sites.unica.it/net4u/simone-porcu/" target="_blank" rel="noopener noreferrer" aria-label="University profile">
+            <i class="fas fa-university" aria-hidden="true"></i>
+          </a>
+          <a href="mailto:simone.porcu@unica.it" aria-label="Email Simone Porcu">
+            <i class="fas fa-envelope" aria-hidden="true"></i>
           </a>
         </div>
       </div>
@@ -88,39 +320,385 @@
 
     <section class="resume-section p-3 p-lg-5 d-flex justify-content-center" id="experience">
       <div class="w-100">
-        <h2 class="mb-5">Experience</h2>
+        <h2>Experience</h2>
 
         <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-5">
           <div class="resume-content">
-            <h3 class="mb-0">Assistant Professor</h3>
-            <div class="subheading mb-3">University of Cagliari</div>
-            <p>
-              <ul>
-               Simone Porcu is an Assistant Professor at the Department of Electrical and Electronic Engineering at the University of Cagliari (Italy). 
-		      He received a bachelor's degree in computer science from the University of Cagliari, Italy, in 2015, a master's degree in computer science in 2017 and a Ph. D. in Electronic and Computer Engineering
-		      from the University of Cagliari in 2021. He also obtained the Doctor Europaeus title for his research period abroad at the Technische Universitat Berlin (September 2018-March 2019). Simone has been a
-		      member of the Net4U Lab (https://net4u.diee.unica.it/) at the University of Cagliari since 2017, a member of the Italian University Consortium for Telecommunications (CNIT) in 2018, and a member of the
-		      IEEE since 2018. 
-		      He has published 7 articles in international journals and 16 papers at international conferences (see my complete publications list at https://scholar.google.com/citations?user=-3k6Zf8AAAAJ).
-		      
-              </ul>
-            </p>
+            <h3 class="mb-0">Assistant Professor, RTD-A</h3>
+            <div class="subheading mb-3">University of Cagliari, Department of Electrical and Electronic Engineering</div>
+            <p>Scientific field 09/IINF-03, Telecommunications, profile IINF-03/A. Member of the Net4U Laboratory.</p>
           </div>
+          <div class="resume-date role-date text-md-right">March 2026 - February 2028</div>
         </div>
+
+        <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-5">
+          <div class="resume-content">
+            <h3 class="mb-0">Assistant Professor, RTD-A</h3>
+            <div class="subheading mb-3">University of Cagliari, MOST National Centre for Sustainable Mobility</div>
+            <p>Research position in Telecommunications within the PNRR-funded MOST project.</p>
+          </div>
+          <div class="resume-date role-date text-md-right">February 2023 - February 2026</div>
+        </div>
+
+        <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-5">
+          <div class="resume-content">
+            <h3 class="mb-0">Research Fellow</h3>
+            <div class="subheading mb-3">University of Cagliari</div>
+            <p class="mb-2"><strong>September 2022 - February 2023:</strong> machine learning techniques supporting legal and judicial processes.</p>
+            <p class="mb-0"><strong>October 2020 - August 2022:</strong> audio and video signal-processing algorithms for context analysis.</p>
+          </div>
+          <div class="resume-date role-date text-md-right">October 2020 - February 2023</div>
+        </div>
+
+        <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-5">
+          <div class="resume-content">
+            <h3 class="mb-0">Visiting PhD Student</h3>
+            <div class="subheading mb-3">Quality and Usability Lab, Technische Universität Berlin, Germany</div>
+            <p>Research on relationships among network impairments, psychophysiological reactions, and the Quality of Experience of multimedia-service users.</p>
+          </div>
+          <div class="resume-date role-date text-md-right">September 2018 - March 2019</div>
+        </div>
+
+        <div class="resume-item d-flex flex-column flex-md-row justify-content-between">
+          <div class="resume-content">
+            <h3 class="mb-0">Software Developer</h3>
+            <div class="subheading mb-3">Cruel S.r.l.</div>
+            <p>Development using Oracle technologies, Java, and JSP.</p>
+          </div>
+          <div class="resume-date role-date text-md-right">November 2015 - March 2016</div>
+        </div>
+      </div>
     </section>
 
-    </div>
+    <hr class="m-0">
 
-  <!-- Bootstrap core JavaScript -->
+    <section class="resume-section p-3 p-lg-5 d-flex align-items-center" id="education">
+      <div class="w-100">
+        <h2>Education</h2>
+
+        <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-5">
+          <div class="resume-content">
+            <h3 class="mb-0">PhD in Electronic and Computer Engineering</h3>
+            <div class="subheading mb-3">University of Cagliari</div>
+            <p class="mb-1"><strong>Thesis:</strong> “Estimation of the QoE for Video Streaming Services Based on Facial Expressions and Gaze Direction”.</p>
+            <p class="mb-0"><strong>Supervisor:</strong> Prof. Luigi Atzori. Doctor Europaeus title.</p>
+          </div>
+          <div class="resume-date role-date text-md-right">2021</div>
+        </div>
+
+        <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-5">
+          <div class="resume-content">
+            <h3 class="mb-0">Master's Degree in Computer Science</h3>
+            <div class="subheading mb-3">University of Cagliari</div>
+            <p>Final grade: 110/110 cum laude.</p>
+          </div>
+          <div class="resume-date role-date text-md-right">2017</div>
+        </div>
+
+        <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-5">
+          <div class="resume-content">
+            <h3 class="mb-0">Bachelor's Degree in Computer Science</h3>
+            <div class="subheading mb-3">University of Cagliari</div>
+            <p>Final grade: 98/110.</p>
+          </div>
+          <div class="resume-date role-date text-md-right">2015</div>
+        </div>
+
+        <div class="resume-item d-flex flex-column flex-md-row justify-content-between">
+          <div class="resume-content">
+            <h3 class="mb-0">Additional Training</h3>
+            <ul class="compact-list mt-3">
+              <li>Vision Understanding and Machine Intelligence Summer School, University of Porto, Portugal, 2018.</li>
+              <li>English language certificate, CEFR level B2, University Language Centre, University of Cagliari, 2018.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="m-0">
+
+    <section class="resume-section p-3 p-lg-5 d-flex align-items-center" id="research">
+      <div class="w-100">
+        <h2>Research</h2>
+        <p class="section-note">
+          The research activity lies at the intersection of telecommunications, multimedia communications, human-centred AI, 5G/6G networks, immersive services, and smart mobility.
+        </p>
+
+        <div class="row">
+          <div class="col-lg-6 mb-4">
+            <div class="research-card">
+              <h3>QoE from Facial and Speech Signals</h3>
+              <p>Non-intrusive Quality of Experience and emotion estimation using facial Action Units, gaze direction, speech features, application measurements, and network impairments. Contributions include cross-database facial-expression data augmentation, multimodal WebRTC QoE modelling, and the WebRTC-QoE dataset.</p>
+            </div>
+          </div>
+          <div class="col-lg-6 mb-4">
+            <div class="research-card">
+              <h3>Collaborative QoE Management</h3>
+              <p>Federated, clustered, and multi-view learning methods for distributed QoE prediction. This line also covers OTT-MNO collaboration in 5G O-RAN, energy-aware resource allocation, NetRate monitoring, and Human Digital Twins for personalised service management.</p>
+            </div>
+          </div>
+          <div class="col-lg-6 mb-4">
+            <div class="research-card">
+              <h3>Immersive Media and 3D Point Clouds</h3>
+              <p>QoE assessment for virtual reality and Metaverse applications, no-reference point-cloud quality assessment, 5G multicast streaming, adaptive multi-object scenes, and improved Draco compression through hybrid KD-tree ordering.</p>
+            </div>
+          </div>
+          <div class="col-lg-6 mb-4">
+            <div class="research-card">
+              <h3>AI, IoT, and Smart Mobility</h3>
+              <p>Machine learning and Internet of Things solutions for smart parking, smart buildings, WiFi-based people counting, dynamic hand-gesture interaction, Digital Twin synchronisation, public transport, and distributed biomedical image analysis.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="m-0">
+
+    <section class="resume-section p-3 p-lg-5 d-flex align-items-center" id="projects">
+      <div class="w-100">
+        <h2>Research Projects and Technology Transfer</h2>
+
+        <h3 class="mb-4">Scientific Coordination</h3>
+        <div class="row mb-4">
+          <div class="col-lg-6 mb-4">
+            <div class="project-card">
+              <h3>PLAY OPTIMUM</h3>
+              <div class="subheading mb-3">AI PLAtform for the energY OPTIMization of Urban Mobility</div>
+              <p><strong>Role:</strong> Scientific Coordinator for the University of Cagliari.</p>
+              <p><strong>Funding:</strong> Sardegna FESR 2025-2027 regional programme, €100,000. Coordinator: GreenShare S.r.l.; partner: University of Cagliari.</p>
+              <p class="mb-0"><strong>Objective:</strong> development of a federated-AI platform that jointly coordinates electric public transport operations and the energy system used to recharge the vehicle fleet.</p>
+            </div>
+          </div>
+          <div class="col-lg-6 mb-4">
+            <div class="project-card">
+              <h3>QEST</h3>
+              <div class="subheading mb-3">QoE Evaluations for multi-cloud Streaming</div>
+              <p><strong>Role:</strong> Scientific Coordinator and Principal Investigator.</p>
+              <p><strong>Period and funding:</strong> March - October 2025, €100,000 through Open Call 2 of the Horizon Europe SPIRIT project, GA 101070672.</p>
+              <p class="mb-0"><strong>Partners:</strong> University of Cagliari, coordinator, and SJM TECH. Activities focused on device-dependent QoE evaluation and adaptive streaming of scenes composed of multiple point clouds.</p>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="mb-3">Participation in Funded Projects</h3>
+        <ul class="compact-list mb-5">
+          <li><strong>DiTTO, 2025 - 2026:</strong> DIgital Twin as The bridge between meTaverse and internet Of things, funded by Fondazione di Sardegna. Research-unit member and proposer.</li>
+          <li><strong>MOST, 2023 - 2026:</strong> National Centre for Sustainable Mobility, funded by the Italian PNRR through the Ministry of University and Research. Researcher and research-unit member.</li>
+          <li><strong>Cagliari Digital Lab, 2023 - 2025:</strong> Cagliari House of Emerging Technologies, funded by MIMIT. Research-unit member for XR activities.</li>
+          <li><strong>Giustizia Smart, 2022 - 2023:</strong> tools and models supporting judicial work, funded by the Italian Ministry of Justice.</li>
+          <li><strong>MyPasS, 2020 - 2022:</strong> Mobility for Passengers as a Service, focusing on ITS and urban mobility services in Cagliari and Naples.</li>
+          <li><strong>MONIFIVE, 2020 - 2022:</strong> secure and intelligent distributed monitoring over 5G for mobility and water services, funded by MISE.</li>
+          <li><strong>NETERGIT, 2017 - 2021:</strong> M2M communication networks and integrated modems for advanced smart-city services, funded by PON-REC.</li>
+        </ul>
+
+        <h3 class="mb-3">Commissioned Research and Technology Transfer</h3>
+        <ul class="compact-list">
+          <li><strong>EY Advisory S.p.A., January - July 2025:</strong> Scientific Coordinator of a €52,000 agreement for an AI-based service that reconstructs 3D content from images and video, including a web platform, automated optimisation, polygonal meshes, and Gaussian Splatting outputs.</li>
+          <li><strong>Chamber of Commerce of Cagliari-Oristano, November 2023 - present:</strong> Scientific Coordinator of six agreements, totalling €43,600, for the technical assessment of company innovation and R&amp;D projects funded through Digital Voucher calls.</li>
+          <li><strong>Technology assessment, 2019 - 2022:</strong> technical evaluator for the Digital Enterprise Point of the Chamber of Commerce of Cagliari-Oristano.</li>
+        </ul>
+      </div>
+    </section>
+
+    <hr class="m-0">
+
+    <section class="resume-section p-3 p-lg-5 d-flex align-items-center" id="teaching">
+      <div class="w-100">
+        <h2>Teaching</h2>
+
+        <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-5">
+          <div class="resume-content">
+            <h3 class="mb-0">Metaverse</h3>
+            <div class="subheading mb-3">University of Cagliari</div>
+            <p>Course lecturer, 60 hours, Master's Degree in Internet Technologies Engineering.</p>
+          </div>
+          <div class="resume-date role-date text-md-right">Since A.Y. 2024/2025</div>
+        </div>
+
+        <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-5">
+          <div class="resume-content">
+            <h3 class="mb-0">Quality of Experience for 2D and 3D Services</h3>
+            <div class="subheading mb-3">PhD Programme in Electronic and Computer Engineering, University of Cagliari</div>
+            <p>Two doctoral-course editions, 20 hours each.</p>
+          </div>
+          <div class="resume-date role-date text-md-right">June and November 2025</div>
+        </div>
+
+        <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-5">
+          <div class="resume-content">
+            <h3 class="mb-0">Metaverse Technologies and Photogrammetry</h3>
+            <div class="subheading mb-3">Transilvania University of Brașov, Romania</div>
+            <p>International teaching assignment, 20 hours.</p>
+          </div>
+          <div class="resume-date role-date text-md-right">18 - 23 November 2024</div>
+        </div>
+
+        <div class="resume-item d-flex flex-column flex-md-row justify-content-between">
+          <div class="resume-content">
+            <h3 class="mb-0">Programming 2</h3>
+            <div class="subheading mb-3">University of Cagliari</div>
+            <p>Teaching tutor, 36 hours in each edition.</p>
+          </div>
+          <div class="resume-date role-date text-md-right">2018 and 2019</div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="m-0">
+
+    <section class="resume-section p-3 p-lg-5 d-flex align-items-center" id="awards">
+      <div class="w-100">
+        <h2>Awards and Recognition</h2>
+        <ul class="fa-ul compact-list">
+          <li><span class="fa-li"><i class="fas fa-trophy text-warning"></i></span><strong>2026:</strong> Finalist, Quality of Multimedia Experience Rising Star Award, QoMEX 2026.</li>
+          <li><span class="fa-li"><i class="fas fa-trophy text-warning"></i></span><strong>2023:</strong> IEEE Communications Society Multimedia Communications Technical Committee Best Journal Paper Award for “Estimation of the Quality of Experience during Video Streaming from Facial Expression and Gaze Direction”.</li>
+          <li><span class="fa-li"><i class="fas fa-trophy text-warning"></i></span><strong>2023:</strong> Diversity and Societal Impact Award at QoMEX 2023 for “Are Quality and Sustainability Reconcilable? A Subjective Study on Video QoE, Luminance and Resolution”.</li>
+          <li><span class="fa-li"><i class="fas fa-award text-warning"></i></span><strong>2020:</strong> Third place, Innois Makeathon, for an IoT solution monitoring urban flows and people's movements.</li>
+          <li><span class="fa-li"><i class="fas fa-award text-warning"></i></span><strong>2018:</strong> PlaceDoc Erasmus+ Fund, €3,000.</li>
+        </ul>
+      </div>
+    </section>
+
+    <hr class="m-0">
+
+    <section class="resume-section p-3 p-lg-5 d-flex align-items-center" id="service">
+      <div class="w-100">
+        <h2>Scientific Service and Affiliations</h2>
+
+        <h3 class="mb-3">Professional Memberships and Standardisation</h3>
+        <ul class="compact-list mb-5">
+          <li>Member of the Networks for Humans Laboratory, University of Cagliari, since 2017.</li>
+          <li>Member of the Italian National Inter-University Consortium for Telecommunications, CNIT, since 2018.</li>
+          <li>IEEE member since 2018.</li>
+          <li>Member of the IEEE Communications Society Multimedia Communications Technical Committee since 2021.</li>
+          <li>Member of the IEEE Computer Society Standards Activities Board Standards Committee, Metaverse PAR Study Group, since 2022.</li>
+          <li>Member of the IEEE Consumer Technology Society Audio/Video Systems and Signal Processing Committee since 2025.</li>
+          <li><strong>Secretary of the IEEE Broadcast Technology Society Italy Chapter since 2025.</strong></li>
+          <li>International scientific collaborations with Technische Universität Berlin, Transilvania University of Brașov, and the University of Klagenfurt, documented by joint publications on QoE, affective signals, sustainability, and multimedia services.</li>
+        </ul>
+
+        <h3 class="mb-3">Editorial Activities</h3>
+        <ul class="compact-list mb-5">
+          <li><strong>Associate Editor</strong>, IEEE Communications Society Communications - Frontiers, 2022 - 2024.</li>
+          <li><strong>Guest Editor</strong>, MDPI Electronics, Special Issue “Human Affective Behavior for Quality of Experience Estimation”, 2021 - 2022.</li>
+        </ul>
+
+        <h3 class="mb-3">Conference Organisation</h3>
+        <ul class="compact-list">
+          <li><strong>Local Chair</strong>, IEEE MeditCom 2026, Cagliari, Italy.</li>
+          <li><strong>Session Chair</strong>, QoMEX 2026 Poster Session 3; QoMEX 2025; QoMEX 2024.</li>
+          <li><strong>General Chair</strong>, IEEE SPS/EURASIP Summer School on Metaverse Technologies, Cagliari, 2023.</li>
+          <li><strong>Outreach Chair</strong>, IEEE Internet of Things Vertical and Topical Summit for Tourism, 2021.</li>
+          <li><strong>Facility Chair</strong>, QoMEX 2018, Cagliari.</li>
+          <li><strong>Technical Program Committee member</strong>, IEEE ICCE 2022, QoMEX 2022 - 2025, and ACM Multimedia Systems 2025 - 2026.</li>
+        </ul>
+      </div>
+    </section>
+
+    <hr class="m-0">
+
+    <section class="resume-section p-3 p-lg-5 d-flex align-items-center" id="talks">
+      <div class="w-100">
+        <h2>Invited Talks and Conference Presentations</h2>
+
+        <h3 class="mb-3">Invited Talk</h3>
+        <div class="resume-item mb-5">
+          <h3 class="mb-0">Facial and Speech-based Signal Processing Systems for Quality and Emotion Estimation of Multimedia Applications</h3>
+          <div class="subheading mb-2">IEEE VCIP 2025, Klagenfurt, Austria</div>
+          <p>Invited speaker, 1 - 4 December 2025.</p>
+        </div>
+
+        <h3 class="mb-3">Presentations as Speaker</h3>
+        <ul class="compact-list">
+          <li><strong>QoMEX 2026, Cardiff, 29 June - 3 July 2026:</strong> “Improving Draco Point Cloud Compression via a Hybrid KD-Tree Approach”.</li>
+          <li><strong>IEEE ICC 2026, Glasgow, 24 - 28 May 2026:</strong> “Bridging IoT and the Metaverse: Policies for the Synchronization of Digital Twins”.</li>
+          <li><strong>QoMEX 2025, Madrid, 29 September - 3 October 2025:</strong> “QoE in Multi-user Collaborative Virtual Reality Games: Impact of Network and Avatar Quality”.</li>
+          <li><strong>QoMEX 2024, Karlshamn, 18 - 20 June 2024:</strong> “NetRate: An Application for Collecting QoE, Energy, and Network Data on Android Devices”.</li>
+          <li><strong>ICASSPW 2023, Rhodes, 4 - 10 June 2023:</strong> “A Clustered Federated Learning Approach for Estimating the Quality of Experience of Web Users”.</li>
+          <li><strong>QoMEX 2022, Lippstadt, 5 - 7 September 2022:</strong> “Quality of Experience in the Metaverse: An Initial Analysis on Quality Dimensions and Assessment”.</li>
+          <li><strong>QoMEX 2019, Berlin, 5 - 7 June 2019:</strong> “Emotional Impact of Video Quality: Self-Assessment and Facial Expression Recognition”.</li>
+          <li><strong>QoMEX 2019, Berlin, 5 - 7 June 2019:</strong> “Towards the Evaluation of the Effects of Ambient Illumination and Noise on Quality of Experience”.</li>
+          <li><strong>ICIN 2019, Paris, 18 - 21 February 2019:</strong> “Towards the Prediction of the Quality of Experience from Facial Expression and Gaze Direction”.</li>
+        </ul>
+      </div>
+    </section>
+
+    <hr class="m-0">
+
+    <section class="resume-section p-3 p-lg-5 d-flex align-items-center" id="publications">
+      <div class="w-100">
+        <h2>Publications</h2>
+        <p class="section-note">47 scientific publications: 15 journal articles, 31 international conference papers, and 1 technical-report chapter. The list is ordered from newest to oldest within each category.</p>
+
+        <h3 class="mb-4">Journal Articles</h3>
+        <ul class="publication-list mb-5">
+          <li><span class="pub-code">R1.</span>C. C. Gonzalez, E. F. Pupo, A. Floris, <strong>S. Porcu</strong>, M. Murroni, and L. Atzori, “OTT-MNO collaboration for a network-layer ML-based QoE prediction for video streaming over 5G O-RAN,” <em>Computer Networks</em>, Art. no. 112152, 2026. <a class="doi-link" href="https://doi.org/10.1016/j.comnet.2026.112152" target="_blank" rel="noopener noreferrer">DOI</a></li>
+          <li><span class="pub-code">R2.</span>M. Fratta, A. Floris, <strong>S. Porcu</strong>, and L. Atzori, “The human digital twin for service management: Architecture and user modelling,” <em>Computer Communications</em>, Art. no. 108526, 2026. <a class="doi-link" href="https://doi.org/10.1016/j.comcom.2026.108526" target="_blank" rel="noopener noreferrer">DOI</a></li>
+          <li><span class="pub-code">R3.</span>S. Serrano, O. Serghini, G. Esposito, S. Carbone, C. Mento, A. Floris, <strong>S. Porcu</strong>, and L. Atzori, “Review and comparative analysis of databases for speech emotion recognition,” <em>Data</em>, vol. 10, Art. no. 164, 2025. <a class="doi-link" href="https://doi.org/10.3390/data10100164" target="_blank" rel="noopener noreferrer">DOI</a></li>
+          <li><span class="pub-code">R4.</span>L. Putzu, <strong>S. Porcu</strong>, and A. Loddo, “Distributed collaborative machine learning in real-world application scenario: A white blood cell subtypes classification case study,” <em>Image and Vision Computing</em>, vol. 162, Art. no. 105673, 2025. <a class="doi-link" href="https://doi.org/10.1016/j.imavis.2025.105673" target="_blank" rel="noopener noreferrer">DOI</a></li>
+          <li><span class="pub-code">R5.</span><strong>S. Porcu</strong>, A. Floris, and L. Atzori, “Will virtual reality transform online synchronous learning? Evidence from a Quality of Experience subjective assessment,” <em>IEEE Transactions on Learning Technologies</em>, vol. 18, pp. 606-618, 2025. <a class="doi-link" href="https://doi.org/10.1109/TLT.2025.3572175" target="_blank" rel="noopener noreferrer">DOI</a></li>
+          <li><span class="pub-code">R6.</span><strong>S. Porcu</strong>, C. Marche, and A. Floris, “No-reference objective quality metrics for 3D point clouds: A review,” <em>Sensors</em>, vol. 24, no. 22, Art. no. 7383, 2024. <a class="doi-link" href="https://doi.org/10.3390/s24227383" target="_blank" rel="noopener noreferrer">DOI</a></li>
+          <li><span class="pub-code">R7.</span>G. Bingol, <strong>S. Porcu</strong>, A. Floris, and L. Atzori, “WebRTC-QoE: A dataset of QoE assessment of subjective scores, network impairments, and facial and speech features,” <em>Computer Networks</em>, vol. 244, Art. no. 110356, 2024. <a class="doi-link" href="https://doi.org/10.1016/j.comnet.2024.110356" target="_blank" rel="noopener noreferrer">DOI</a></li>
+          <li><span class="pub-code">R8.</span>G. Bingol, <strong>S. Porcu</strong>, A. Floris, and L. Atzori, “QoE estimation of WebRTC-based audio-visual conversations from facial and speech features,” <em>ACM Transactions on Multimedia Computing, Communications and Applications</em>, vol. 20, no. 5, pp. 1-23, 2024. <a class="doi-link" href="https://doi.org/10.1145/3638251" target="_blank" rel="noopener noreferrer">DOI</a></li>
+          <li><span class="pub-code">R9.</span>A. Floris, <strong>S. Porcu</strong>, and L. Atzori, “Controlling media player with hands: A Transformer approach and a Quality of Experience assessment,” <em>ACM Transactions on Multimedia Computing, Communications and Applications</em>, vol. 20, no. 5, pp. 1-22, 2024. <a class="doi-link" href="https://doi.org/10.1145/3638560" target="_blank" rel="noopener noreferrer">DOI</a></li>
+          <li><span class="pub-code">R10.</span>G. Fronteddu, <strong>S. Porcu</strong>, A. Floris, and L. Atzori, “A dynamic hand gesture recognition dataset for human-computer interfaces,” <em>Computer Networks</em>, vol. 205, Art. no. 108781, 2022. <a class="doi-link" href="https://doi.org/10.1016/j.comnet.2022.108781" target="_blank" rel="noopener noreferrer">DOI</a></li>
+          <li><span class="pub-code">R11.</span>A. Floris, <strong>S. Porcu</strong>, L. Atzori, and R. Girau, “A Social IoT-based platform for the deployment of a smart parking solution,” <em>Computer Networks</em>, vol. 205, Art. no. 108756, 2022. <a class="doi-link" href="https://doi.org/10.1016/j.comnet.2021.108756" target="_blank" rel="noopener noreferrer">DOI</a></li>
+          <li><span class="pub-code">R12.</span><strong>S. Porcu</strong>, A. Floris, and L. Atzori, “Analysis of the quality of remote working experience: A speech-based approach,” <em>Quality and User Experience</em>, vol. 7, no. 1, pp. 1-14, 2022. <a class="doi-link" href="https://doi.org/10.1007/s41233-022-00049-w" target="_blank" rel="noopener noreferrer">DOI</a></li>
+          <li><span class="pub-code">R13.</span>A. Floris, <strong>S. Porcu</strong>, R. Girau, and L. Atzori, “An IoT-based smart building solution for indoor environment management and occupants prediction,” <em>Energies</em>, vol. 14, Art. no. 2959, 2021. <a class="doi-link" href="https://doi.org/10.3390/en14102959" target="_blank" rel="noopener noreferrer">DOI</a></li>
+          <li><span class="pub-code">R14.</span><strong>S. Porcu</strong>, A. Floris, J.-N. Voigt-Antons, L. Atzori, and S. Möller, “Estimation of the Quality of Experience during video streaming from facial expression and gaze direction,” <em>IEEE Transactions on Network and Service Management</em>, vol. 17, no. 4, pp. 2702-2716, 2020. <a class="doi-link" href="https://doi.org/10.1109/TNSM.2020.3018303" target="_blank" rel="noopener noreferrer">DOI</a></li>
+          <li><span class="pub-code">R15.</span><strong>S. Porcu</strong>, A. Floris, and L. Atzori, “Evaluation of data augmentation techniques for facial expression recognition systems,” <em>Electronics</em>, vol. 9, Art. no. 1892, 2020. <a class="doi-link" href="https://doi.org/10.3390/electronics9111892" target="_blank" rel="noopener noreferrer">DOI</a></li>
+        </ul>
+
+        <h3 class="mb-4">International Conference Papers</h3>
+        <ul class="publication-list mb-5">
+          <li><span class="pub-code">C1.</span>A. Congia, <strong>S. Porcu</strong>, A. Floris, and L. Atzori, “Towards the Development of QoE Generative Models,” <em>18th International Conference on Quality of Multimedia Experience, QoMEX</em>, pp. 1-4, 2026. <a class="doi-link" href="https://doi.org/10.1109/QoMEX69967.2026.11618361" target="_blank" rel="noopener noreferrer">DOI</a></li>
+          <li><span class="pub-code">C2.</span>N. Tore, <strong>S. Porcu</strong>, A. Floris, and L. Atzori, “Improving Draco Point Cloud Compression via a Hybrid KD-Tree Approach,” <em>18th International Conference on Quality of Multimedia Experience, QoMEX</em>, pp. 1-7, 2026. <a class="doi-link" href="https://doi.org/10.1109/QoMEX69967.2026.11618384" target="_blank" rel="noopener noreferrer">DOI</a></li>
+          <li><span class="pub-code">C3.</span>C. Marche, M. Nitti, L. Atzori, and <strong>S. Porcu</strong>, “Bridging IoT and the Metaverse: Policies for the Synchronization of Digital Twins,” <em>IEEE International Conference on Communications, ICC</em>, pp. 1-6, 2026. <a class="doi-link" href="https://doi.org/10.1109/ICC59461.2026.11586992" target="_blank" rel="noopener noreferrer">DOI</a></li>
+          <li><span class="pub-code">C4.</span><strong>S. Porcu</strong> and A. Floris, “Facial and speech-based signal processing systems for Quality of Experience and emotion estimation of multimedia applications,” <em>IEEE International Conference on Visual Communications and Image Processing, VCIP</em>, pp. 1-3, 2025.</li>
+          <li><span class="pub-code">C5.</span>M. Hamidi, <strong>S. Porcu</strong>, A. Floris, and L. Atzori, “MVAW-PCQA: A no-reference point cloud quality assessment via multi-view adaptive weighting,” <em>17th International Conference on Quality of Multimedia Experience, QoMEX</em>, 2025. <a class="doi-link" href="https://doi.org/10.1109/QoMEX65720.2025.11219985" target="_blank" rel="noopener noreferrer">DOI</a></li>
+          <li><span class="pub-code">C6.</span>M. Fratta, <strong>S. Porcu</strong>, G. Martinelli, A. Floris, and L. Atzori, “Leveraging multi-view learning for Quality of Experience prediction models,” <em>17th International Conference on Quality of Multimedia Experience, QoMEX</em>, 2025. <a class="doi-link" href="https://doi.org/10.1109/QoMEX65720.2025.11219988" target="_blank" rel="noopener noreferrer">DOI</a></li>
+          <li><span class="pub-code">C7.</span>G. Bingol, L. Suyunov, Z. Kamolov, A. Floris, <strong>S. Porcu</strong>, and L. Atzori, “QoE in multi-user collaborative virtual reality games: Impact of network and avatar quality,” <em>17th International Conference on Quality of Multimedia Experience, QoMEX</em>, 2025. <a class="doi-link" href="https://doi.org/10.1109/QoMEX65720.2025.11219890" target="_blank" rel="noopener noreferrer">DOI</a></li>
+          <li><span class="pub-code">C8.</span>C. C. Gonzalez, E. F. Pupo, A. Floris, <strong>S. Porcu</strong>, L. Atzori, and M. Murroni, “QoE-aware ML models based on network parameters for video streaming over 5G O-RAN architecture,” <em>IEEE International Symposium on Broadband Multimedia Systems and Broadcasting, BMSB</em>, 2025. <a class="doi-link" href="https://doi.org/10.1109/BMSB65076.2025.11165626" target="_blank" rel="noopener noreferrer">DOI</a></li>
+          <li><span class="pub-code">C9.</span>G. Fiorina, M. Wildbaum, C. C. Gonzalez, E. F. Pupo, A. Floris, <strong>S. Porcu</strong>, M. Murroni, and R. Sotelo, “Estimating Quality of Experience in multicast point cloud streaming over 5G networks,” <em>IEEE BMSB</em>, pp. 1-6, 2025. <a class="doi-link" href="https://doi.org/10.1109/BMSB65076.2025.11165660" target="_blank" rel="noopener noreferrer">DOI</a></li>
+          <li><span class="pub-code">C10.</span>F. Marcello and <strong>S. Porcu</strong>, “Accurate people counting model for smart mobility using WiFi Channel State Information,” <em>IEEE MeditCom</em>, pp. 1-6, 2025. <a class="doi-link" href="https://doi.org/10.1109/MeditCom64437.2025.11104432" target="_blank" rel="noopener noreferrer">DOI</a></li>
+          <li><span class="pub-code">C11.</span>M. A. Hamidi, <strong>S. Porcu</strong>, A. Floris, and L. Atzori, “A Transformer-based modelling approach for robust QoE estimation in video streaming,” <em>23rd Mediterranean Communication and Computer Networking Conference</em>, pp. 1-6, 2025. <a class="doi-link" href="https://doi.org/10.1109/MedComNet65822.2025.11103557" target="_blank" rel="noopener noreferrer">DOI</a></li>
+          <li><span class="pub-code">C12.</span><strong>S. Porcu</strong>, L. Suyunov, A. Floris, and L. Atzori, “NetRate: An application for collecting QoE, energy, and network data on Android devices,” <em>16th International Conference on Quality of Multimedia Experience, QoMEX</em>, pp. 50-53, 2024.</li>
+          <li><span class="pub-code">C13.</span>M. Hamidi, <strong>S. Porcu</strong>, A. Floris, and L. Atzori, “Towards the application of multi-view learning in Quality of Experience collaborative modelling,” <em>16th International Conference on Quality of Multimedia Experience, QoMEX</em>, pp. 286-292, 2024.</li>
+          <li><span class="pub-code">C14.</span>C. C. Gonzalez, E. F. Pupo, G. Bingol, A. Floris, <strong>S. Porcu</strong>, M. Murroni, and L. Atzori, “A QoE-based energy-aware resource allocation solution for 5G heterogeneous networks,” <em>16th International Conference on Quality of Multimedia Experience, QoMEX</em>, pp. 29-35, 2024. <a class="doi-link" href="https://doi.org/10.1109/QoMEX61742.2024.10598282" target="_blank" rel="noopener noreferrer">DOI</a></li>
+          <li><span class="pub-code">C15.</span>M. Hamidi, G. Bingol, A. Floris, <strong>S. Porcu</strong>, and L. Atzori, “Analysis of application-layer data to estimate the QoE of WebRTC-based audiovisual conversations,” <em>IEEE Globecom Workshops</em>, pp. 365-370, 2023. <a class="doi-link" href="https://doi.org/10.1109/GCWkshps58843.2023.10464821" target="_blank" rel="noopener noreferrer">DOI</a></li>
+          <li><span class="pub-code">C16.</span><strong>S. Porcu</strong>, A. Floris, and L. Atzori, “A clustered federated learning approach for estimating the Quality of Experience of Web users,” <em>IEEE ICASSP Workshops</em>, pp. 1-5, 2023. <a class="doi-link" href="https://doi.org/10.1109/ICASSPW59220.2023.10193530" target="_blank" rel="noopener noreferrer">DOI</a></li>
+          <li><span class="pub-code">C17.</span>G. Bingol, <strong>S. Porcu</strong>, A. Floris, and L. Atzori, “An analysis of the trade-off between sustainability and Quality of Experience for video streaming,” <em>IEEE ICC Workshops</em>, pp. 1600-1605, 2023. <a class="doi-link" href="https://doi.org/10.1109/ICCWorkshops57953.2023.10283614" target="_blank" rel="noopener noreferrer">DOI</a></li>
+          <li><span class="pub-code">C18.</span>A. Floris, <strong>S. Porcu</strong>, L. Atzori, M. Fadda, M. Anedda, C. Gavrila, V. Popescu, and D. Giusto, “Energy saving architecture based on Android TV in a smart home environment,” <em>IEEE BMSB</em>, pp. 1-4, 2023. <a class="doi-link" href="https://doi.org/10.1109/BMSB58369.2023.10211240" target="_blank" rel="noopener noreferrer">DOI</a></li>
+          <li><span class="pub-code">C19.</span>G. Bingol, A. Floris, <strong>S. Porcu</strong>, C. Timmerer, and L. Atzori, “Are Quality and Sustainability Reconcilable? A subjective study on video QoE, luminance and resolution,” <em>15th International Conference on Quality of Multimedia Experience, QoMEX</em>, pp. 19-24, 2023. <a class="doi-link" href="https://doi.org/10.1109/QoMEX58391.2023.10178513" target="_blank" rel="noopener noreferrer">DOI</a></li>
+          <li><span class="pub-code">C20.</span>L. Serreli, G. Bingol, <strong>S. Porcu</strong>, A. Floris, and M. Martalo, “Robust QUIC-based signalling for WebRTC in impaired networks,” <em>IEEE MeditCom</em>, pp. 187-192, 2023. <a class="doi-link" href="https://doi.org/10.1109/MeditCom58224.2023.10266652" target="_blank" rel="noopener noreferrer">DOI</a></li>
+          <li><span class="pub-code">C21.</span>G. Bingol, <strong>S. Porcu</strong>, A. Floris, and L. Atzori, “QoE estimation of WebRTC-based audiovisual conversations from facial expressions,” <em>16th International Conference on Signal-Image Technology and Internet-Based Systems</em>, pp. 577-584, 2022. <a class="doi-link" href="https://doi.org/10.1109/SITIS57111.2022.00092" target="_blank" rel="noopener noreferrer">DOI</a></li>
+          <li><span class="pub-code">C22.</span><strong>S. Porcu</strong>, A. Floris, and L. Atzori, “CB-FL: Cluster-based federated learning applied to Quality of Experience modelling,” <em>16th International Conference on Signal-Image Technology and Internet-Based Systems</em>, pp. 585-591, 2022. <a class="doi-link" href="https://doi.org/10.1109/SITIS57111.2022.00093" target="_blank" rel="noopener noreferrer">DOI</a></li>
+          <li><span class="pub-code">C23.</span>G. Bingol, L. Serreli, <strong>S. Porcu</strong>, A. Floris, and L. Atzori, “The impact of network impairments on the QoE of WebRTC applications: A subjective study,” <em>14th International Conference on Quality of Multimedia Experience, QoMEX</em>, pp. 1-6, 2022. <a class="doi-link" href="https://doi.org/10.1109/QoMEX55416.2022.9900882" target="_blank" rel="noopener noreferrer">DOI</a></li>
+          <li><span class="pub-code">C24.</span><strong>S. Porcu</strong>, A. Floris, and L. Atzori, “Quality of Experience in the Metaverse: An initial analysis on quality dimensions and assessment,” <em>14th International Conference on Quality of Multimedia Experience, QoMEX</em>, pp. 1-4, 2022. <a class="doi-link" href="https://doi.org/10.1109/QoMEX55416.2022.9900897" target="_blank" rel="noopener noreferrer">DOI</a></li>
+          <li><span class="pub-code">C25.</span><strong>S. Porcu</strong>, A. Floris, M. Anedda, V. Popescu, M. Fadda, and L. Atzori, “Quality of Experience eye gaze analysis on HbbTV smart home notification system,” <em>IEEE BMSB</em>, pp. 1-6, 2020. <a class="doi-link" href="https://doi.org/10.1109/BMSB49480.2020.9379794" target="_blank" rel="noopener noreferrer">DOI</a></li>
+          <li><span class="pub-code">C26.</span>A. Floris, R. Girau, <strong>S. Porcu</strong>, G. Pettorru, and L. Atzori, “Implementation of a magnetometer based vehicle detection system for smart parking applications,” <em>IEEE International Smart Cities Conference</em>, pp. 1-7, 2020. <a class="doi-link" href="https://doi.org/10.1109/ISC251055.2020.9239005" target="_blank" rel="noopener noreferrer">DOI</a></li>
+          <li><span class="pub-code">C27.</span><strong>S. Porcu</strong>, S. Uhrig, J.-N. Voigt-Antons, S. Möller, and L. Atzori, “Emotional impact of video quality: Self-assessment and facial expression recognition,” <em>11th International Conference on Quality of Multimedia Experience, QoMEX</em>, pp. 1-6, 2019. <a class="doi-link" href="https://doi.org/10.1109/QoMEX.2019.8743186" target="_blank" rel="noopener noreferrer">DOI</a></li>
+          <li><span class="pub-code">C28.</span><strong>S. Porcu</strong>, A. Floris, and L. Atzori, “Towards the evaluation of the effects of ambient illumination and noise on Quality of Experience,” <em>11th International Conference on Quality of Multimedia Experience, QoMEX</em>, pp. 1-6, 2019. <a class="doi-link" href="https://doi.org/10.1109/QoMEX.2019.8743227" target="_blank" rel="noopener noreferrer">DOI</a></li>
+          <li><span class="pub-code">C29.</span><strong>S. Porcu</strong>, A. Floris, and L. Atzori, “Towards the prediction of the Quality of Experience from facial expression and gaze direction,” <em>22nd Conference on Innovation in Clouds, Internet and Networks and Workshops</em>, pp. 82-87, 2019. <a class="doi-link" href="https://doi.org/10.1109/ICIN.2019.8685917" target="_blank" rel="noopener noreferrer">DOI</a></li>
+          <li><span class="pub-code">C30.</span>A. Floris, <strong>S. Porcu</strong>, and L. Atzori, “Quality of Experience management of smart city services,” <em>10th International Conference on Quality of Multimedia Experience, QoMEX</em>, pp. 1-3, 2018. <a class="doi-link" href="https://doi.org/10.1109/QoMEX.2018.8463420" target="_blank" rel="noopener noreferrer">DOI</a></li>
+          <li><span class="pub-code">C31.</span><strong>S. Porcu</strong>, A. Loddo, L. Putzu, and C. Di Ruberto, “White blood cells counting via vector field convolution nuclei segmentation,” <em>13th International Joint Conference on Computer Vision, Imaging and Computer Graphics Theory and Applications</em>, vol. 4, pp. 227-234, 2018. <a class="doi-link" href="https://doi.org/10.5220/0006723202270234" target="_blank" rel="noopener noreferrer">DOI</a></li>
+        </ul>
+
+        <h3 class="mb-4">Other Publications</h3>
+        <ul class="publication-list">
+          <li><span class="pub-code">A1.</span>A. Floris, <strong>S. Porcu</strong>, M. Anedda, and D. Giusto, “Affective-based modelling approaches for Quality of Experience-based management systems,” <em>CNIT Technical Report 13: Signal Processing and Learning for Next Generation Multimedia</em>, Chapter 10, 2024. <a class="doi-link" href="https://doi.org/10.57620/CNIT-Report_13" target="_blank" rel="noopener noreferrer">DOI</a></li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
   <script src="vendor/jquery/jquery.min.js"></script>
   <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-
-  <!-- Plugin JavaScript -->
   <script src="vendor/jquery-easing/jquery.easing.min.js"></script>
-
-  <!-- Custom scripts for this template -->
   <script src="js/resume.min.js"></script>
-
 </body>
 
 </html>
